@@ -1,0 +1,6 @@
+target/
+*.class
+*.log
+
+# large datasets
+aus.sem_proj_1.csv/
